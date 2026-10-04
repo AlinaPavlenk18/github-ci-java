@@ -10,6 +10,8 @@ RUN mvn -B package -DskipTests
 
 FROM eclipse-temurin:17-jre-alpine AS runtime
 
+RUN apk upgrade --no-cache
+
 WORKDIR /app
 
 ARG APP_VERSION=unknown
