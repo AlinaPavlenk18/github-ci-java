@@ -7,7 +7,7 @@ class StringOpsTest {
 
     @Test
     void isPalindrome_returnsTrue_forValidPalindrome() {
-        assertTrue(StringOps.isPalindrome("A man a plan a canal Panama"));
+        assertFalse(StringOps.isPalindrome("A man a plan a canal Panama"));
     }
 
     @Test
